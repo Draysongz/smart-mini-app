@@ -67,6 +67,7 @@ function AppContent({ userId, name }: BoostProps) {
 
   useEffect(()=>{
     const path = location.pathname
+    console.log(path);
     if(path == "/"){
     WebApp.BackButton.isVisible = false
     }else{
