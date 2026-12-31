@@ -5,38 +5,7 @@ import { useCards } from "../hooks/useCards"
 import { ClipLoader } from "react-spinners"
 import { useUpdateCoinsPerHour } from "../hooks/useUpdateCoinsPerHour"
 
-// const techCardsData = [
-//   {
-//     name: "Blockchain",
-//     perHr: 95,
-//     price: 750,
-//     level: 0,
-//   },
-//   {
-//     name: "Coin",
-//     perHr: 115,
-//     price: 500,
-//     level: 0,
-//   },
-//   {
-//     name: "Token",
-//     perHr: 51,
-//     price: 2000,
-//     level: 0,
-//   },
-//   {
-//     name: "Hash",
-//     perHr: 150,
-//     price: 3500,
-//     level: 0,
-//   },
-//   {
-//     name: "Mining",
-//     perHr: 217,
-//     price: 1750,
-//     level: 0,
-//   },
-// ]
+
 
 interface TechProps {
   userId: number | undefined
